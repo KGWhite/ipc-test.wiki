@@ -7,8 +7,6 @@ Welcome to the ipc-test wiki!
 * PHP
   * [PHP 中最快的 IPC (Fastest IPC in PHP)](https://tw.coderbridge.com/questions/e078d22a547d461bb3bf38f8a1ae3525)
   * [一起聊聊PHP SOCKET程式設計(附詳解)](https://tw511.com/a/01/35822.html)
-  * Video：
-    * 
 * Python
   * [安裝Python3.6 & Pip3 On CentOS 7 ](https://jovepater.com/article/python3-pip3-on-centos-7-installation/)
   * [Python基於Socket實現簡易多人聊天室](https://iter01.com/562533.html)
