@@ -11,3 +11,4 @@ Welcome to the ipc-test wiki!
   * [安裝Python3.6 & Pip3 On CentOS 7 ](https://jovepater.com/article/python3-pip3-on-centos-7-installation/)
   * [Python基於Socket實現簡易多人聊天室](https://iter01.com/562533.html)
   * [How to Install Python 3.10 (or 3.11) on CentOS](https://linuxstans.com/how-to-install-python-centos/)
+  * [極簡說明Multi-thread/Multi-process、CPU-bound/IO-bound和GIL](https://www.ycc.idv.tw/multithread-multiprocess-gil.html?fbclid=IwAR1HRnvjgwH_RzmNXLQYuruOD3xUqhyNmrp1Tg9umA1Id-EaeU6XhPKTg7g)
