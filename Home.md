@@ -14,3 +14,7 @@ Welcome to the ipc-test wiki!
   * [極簡說明Multi-thread/Multi-process、CPU-bound/IO-bound和GIL](https://www.ycc.idv.tw/multithread-multiprocess-gil.html?fbclid=IwAR1HRnvjgwH_RzmNXLQYuruOD3xUqhyNmrp1Tg9umA1Id-EaeU6XhPKTg7g)
   * [python3.7安装， 解决pip is configured with locations that require TLS/SSL问题](https://blog.csdn.net/lkgCSDN/article/details/84403329)
   * [[Python] 小知識：== 和 is 的差異](https://clay-atlas.com/blog/2020/08/04/python-cn-equal-is-difference/)
+    * == 值相等，is 記憶體位置相同
+    * cmd 下 兩個變數賦予相同數值，記憶體位置會不同，is 會回傳 false (有例外如下) 
+    * 變數賦值若在 -5 ~ 256，都是固定的記憶體位址
+    * 寫好後再由直譯器 (Interpreter) 執行，會經過優化，即便超過 256 仍會指向同一個記憶體位置
